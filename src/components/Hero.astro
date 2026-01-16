@@ -1,0 +1,60 @@
+---
+import HeroVisual from './HeroVisual';
+---
+
+<section class="relative pt-20 pb-16 lg:pt-32 lg:pb-24 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+      
+      {/* Text Content */}
+      <div class="lg:col-span-5 text-center lg:text-left mb-12 lg:mb-0">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold text-gray-900 tracking-tight mb-6">
+          Replace the <span class="text-whatsapp-green">Front Desk</span>.<br/>
+          Stop Revenue <span class="text-red-500">Leakage</span>.
+        </h1>
+        
+        <p class="text-lg sm:text-xl text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          The Agentic AI Operating System built for small & mid-market hotels. Save <span class="font-bold text-gray-900">₹40,000–₹80,000/month</span> by replacing manual front-desk operations with autonomous AI.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+             <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all bg-whatsapp-green rounded-full hover:bg-whatsapp-dark shadow-xl shadow-whatsapp-green/30 hover:shadow-whatsapp-green/50 transform hover:-translate-y-1">
+                Request a Demo
+            </a>
+            <a href="#simulator" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-gray-700 transition-all bg-white border-2 border-gray-200 rounded-full hover:border-whatsapp-green hover:text-whatsapp-green">
+                See How It Works
+            </a>
+        </div>
+        
+        <div class="mt-8 flex items-center justify-center lg:justify-start space-x-6 text-sm text-gray-500 font-medium">
+            <div class="flex items-center">
+                <svg class="w-5 h-5 text-whatsapp-green mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                No App Download
+            </div>
+             <div class="flex items-center">
+                <svg class="w-5 h-5 text-whatsapp-green mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Setup in 2 Days
+            </div>
+        </div>
+      </div>
+
+      {/* Visual Content */}
+      <div class="lg:col-span-7">
+        <HeroVisual client:load />
+      </div>
+
+    </div>
+  </div>
+  
+  {/* Background Decoration */}
+  <div class="absolute top-0 right-0 -z-10 opacity-30 transform translate-x-1/3 -translate-y-1/4 pointer-events-none">
+    <svg width="404" height="784" fill="none" viewBox="0 0 404 784">
+        <defs>
+            <pattern id="5d0dd344-b041-4d26-bec4-8d33ea57ec9b" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                <rect x="0" y="0" width="4" height="4" class="text-gray-200" fill="currentColor" />
+            </pattern>
+        </defs>
+        <rect width="404" height="784" fill="url(#5d0dd344-b041-4d26-bec4-8d33ea57ec9b)" />
+    </svg>
+  </div>
+</section>

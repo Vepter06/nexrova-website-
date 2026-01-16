@@ -1,0 +1,33 @@
+---
+import '../styles/global.css';
+import '@fontsource/inter';
+import '@fontsource/outfit';
+import Navbar from '../components/Navbar';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+	title: string;
+    description?: string;
+}
+
+const { title, description = "Nexrova - Agentic AI Operating System for Hotels" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body class="bg-gray-50 text-gray-900 antialiased font-sans selection:bg-whatsapp-green selection:text-white">
+        <Navbar client:load />
+		<div class="pt-16">
+            <slot />
+        </div>
+        <Footer />
+	</body>
+</html>

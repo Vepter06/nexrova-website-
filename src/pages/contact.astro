@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm';
+import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
+---
+
+<Layout title="Contact Us - Nexrova">
+  <main class="py-24 bg-gray-50 min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-24 items-start">
+        
+        {/* Contact Info */}
+        <div>
+          <h1 class="text-4xl md:text-5xl font-heading font-bold text-gray-900 mb-6">
+            Ready to autopilot your hotel?
+          </h1>
+          <p class="text-xl text-gray-600 mb-12">
+            Schedule a 15-minute demo. See how Nexrova can save you hours of work and lakhs in revenue.
+          </p>
+
+          <div class="space-y-8">
+            <div class="flex items-start gap-4">
+              <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-100 text-whatsapp-green">
+                <MessageCircle size={24} />
+              </div>
+              <div>
+                <h3 class="font-bold text-gray-900 text-lg">WhatsApp Us</h3>
+                <p class="text-gray-600">Response within 5 minutes</p>
+                <a href="#" class="text-whatsapp-green font-medium mt-1 inline-block">+91 76049 60957</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-100 text-blue-600">
+                <Mail size={24} />
+              </div>
+              <div>
+                <h3 class="font-bold text-gray-900 text-lg">Email Us</h3>
+                <p class="text-gray-600">For partnerships & support</p>
+                <a href="mailto:nexrovatech@gmail.com" class="text-blue-600 font-medium mt-1 inline-block">nexrovatech@gmail.com</a>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+        {/* Form */}
+        <div>
+            <ContactForm client:load />
+        </div>
+
+      </div>
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Simulator from '../components/Simulator';
+import HomeFeatures from '../components/HomeFeatures.astro';
+---
+
+<Layout title="Nexrova - Agentic AI Hotel Operating System">
+	<main>
+		<Hero />
+        <!-- Simulator Placeholder -->
+        <section id="simulator" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-heading font-bold text-gray-900 mb-4">Running on Your Hotel</h2>
+                <p class="text-gray-600 mb-12">See how Nexrova handles your operations automatically.</p>
+                <Simulator client:visible />
+            </div>
+        </section>
+        <HomeFeatures />
+	</main>
+</Layout>

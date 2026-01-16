@@ -1,0 +1,114 @@
+---
+import { UserCheck, CreditCard, Shield, ClipboardList, FileBarChart, Lock } from 'lucide-react';
+---
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(250px,auto)]">
+    
+    {/* 1. Front Desk Replacement (Large) */}
+    <div class="md:col-span-2 bg-gray-50 rounded-3xl p-8 border border-gray-100 relative overflow-hidden group hover:border-whatsapp-green/30 transition-colors">
+        <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+            <UserCheck size={120} />
+        </div>
+        <div class="relative z-10 h-full flex flex-col justify-between">
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-blue-600 shadow-sm">
+                    <UserCheck size={24} />
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900">Front Desk Replacement</h3>
+                <p class="text-gray-600 max-w-md">
+                    AI handles the entire guest lifecycle: ID verification, Service Requests, and Check-outs. 
+                    <br/><br/>
+                    <span class="font-bold text-gray-900">Impact: </span> Reduces staff requirement by 2-4 members, saving ₹40k-₹80k monthly.
+                </p>
+            </div>
+             <div class="mt-8">
+                 <div class="inline-flex items-center text-sm font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full">
+                    Autonomous
+                 </div>
+            </div>
+        </div>
+    </div>
+
+    {/* 2. Payment Monitoring (Tall) */}
+    <div class="md:row-span-2 bg-gray-900 text-white rounded-3xl p-8 border border-gray-800 relative overflow-hidden group">
+         <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-green-500 rounded-full blur-[80px] opacity-20 group-hover:opacity-40 transition-opacity"></div>
+         <div class="relative z-10 h-full flex flex-col justify-between">
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center text-green-400 border border-gray-700">
+                    <CreditCard size={24} />
+                </div>
+                <h3 class="text-2xl font-bold">Payment Monitoring</h3>
+                <p class="text-gray-400">
+                    Matches every incoming payment (UPI/Cash) to bookings in real-time.
+                </p>
+                <div class="bg-gray-800/50 rounded-xl p-4 border border-gray-700 text-sm space-y-3">
+                    <div class="flex justify-between items-center text-gray-400">
+                        <span>Expected</span>
+                        <span>₹12,400</span>
+                    </div>
+                     <div class="flex justify-between items-center text-white font-bold">
+                        <span>Received</span>
+                        <span class="text-green-400">₹12,400</span>
+                    </div>
+                    <div class="h-1 bg-gray-700 rounded-full overflow-hidden">
+                        <div class="h-full w-full bg-green-500"></div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500 mt-4">Flags mismatches before checkout. Catches extra charges like tea & laundry.</p>
+        </div>
+    </div>
+
+    {/* 3. Daily Owner Summary (Medium) */}
+    <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm group hover:shadow-md transition-shadow">
+        <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600 mb-4">
+            <FileBarChart size={24} />
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Daily Owner Summary</h3>
+        <p class="text-gray-600 text-sm">
+            An AI-generated report sent daily on WhatsApp: Occupancy, Collections, Pending Cash.
+        </p>
+    </div>
+
+    {/* 4. Check-in Security (Medium) */}
+     <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm group hover:shadow-md transition-shadow">
+        <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center text-orange-600 mb-4">
+            <Shield size={24} />
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Check-in Security</h3>
+        <p class="text-gray-600 text-sm">
+            Structured flow: Guest Confirmation -> ID Upload -> Staff Verification -> Audit Trail.
+        </p>
+    </div>
+
+     {/* 5. Staff Accountability & Asset (Wide) */}
+    <div class="md:col-span-2 bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 border border-gray-100 flex flex-col md:flex-row gap-8 items-start md:items-center">
+         <div class="flex-1 space-y-4">
+             <div class="flex gap-4">
+                <div class="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600">
+                    <ClipboardList size={24} />
+                </div>
+                 <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center text-red-600">
+                    <Lock size={24} />
+                </div>
+             </div>
+             <h3 class="text-2xl font-bold text-gray-900">Total Control</h3>
+             <p class="text-gray-600">
+                 Tracks staff attendance and task completion. Plus, integration with IoT locks and RFID tags prevents unauthorized entry and linen theft.
+             </p>
+         </div>
+          <div class="flex-1 w-full bg-white rounded-xl border border-gray-200 p-4 shadow-sm">
+             <div class="flex items-center gap-3 mb-2 border-b border-gray-50 pb-2">
+                 <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                 <span class="text-sm font-medium">Room 104 Cleaned</span>
+                 <span class="ml-auto text-xs text-gray-400">10:45 AM</span>
+             </div>
+              <div class="flex items-center gap-3">
+                 <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                 <span class="text-sm font-medium">Linen Count Mismatch</span>
+                 <span class="ml-auto text-xs text-gray-400">11:02 AM</span>
+             </div>
+          </div>
+    </div>
+
+</div>

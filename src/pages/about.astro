@@ -1,0 +1,70 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Target, Users, Zap } from 'lucide-react';
+---
+
+<Layout title="About Us - Nexrova">
+  <main class="bg-white">
+      {/* Hero */}
+      <section class="py-24 bg-gray-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"></div>
+         <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-whatsapp-green my-auto rounded-full blur-[120px] opacity-20 translate-x-1/3"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-heading font-extrabold mb-6">
+                Our Mission is Simple.
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto">
+                To build the Autonomous Hotel.
+                <br/>
+                <span class="text-white">Where software does the work, and humans deliver the hospitality.</span>
+            </p>
+        </div>
+      </section>
+
+      {/* Values */}
+      <section class="py-24">
+         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div>
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-green-600 mx-auto mb-6">
+                        <Zap size={32} />
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Speed is Everything</h3>
+                    <p class="text-gray-600">
+                        Guests shouldn't wait. Owners shouldn't guess. We build real-time systems that move as fast as your business.
+                    </p>
+                </div>
+                 <div>
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 mx-auto mb-6">
+                        <Target size={32} />
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Zero Friction</h3>
+                    <p class="text-gray-600">
+                        No apps. No complex logins. We use the tools people already love (WhatsApp) to drive adoption.
+                    </p>
+                </div>
+                 <div>
+                    <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 mx-auto mb-6">
+                        <Users size={32} />
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Owner First</h3>
+                    <p class="text-gray-600">
+                        We build for the owner. Our goal is to give you back your time and secure your revenue.
+                    </p>
+                </div>
+            </div>
+         </div>
+      </section>
+
+      <section class="py-24 text-center">
+         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+             <h2 class="text-3xl font-heading font-bold text-gray-900 mb-8">Join the Revolution</h2>
+             <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all bg-gray-900 rounded-full hover:bg-gray-800 shadow-xl">
+                Get Started Today
+            </a>
+         </div>
+      </section>
+
+  </main>
+</Layout>

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Inter", system-ui, sans-serif;
+    --font-heading: "Outfit", system-ui, sans-serif;
+
+    --color-whatsapp-green: #25D366;
+    --color-whatsapp-dark: #075E54;
+    --color-whatsapp-teal: #128C7E;
+
+    --color-dashboard-bg: #0f172a;
+    --color-dashboard-card: #1e293b;
+    --color-dashboard-accent: #3b82f6;
+}
+
+body {
+    font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+}
